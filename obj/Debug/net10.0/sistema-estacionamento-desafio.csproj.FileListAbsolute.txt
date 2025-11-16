@@ -1,0 +1,14 @@
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\bin\Debug\net10.0\sistema-estacionamento-desafio.exe
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\bin\Debug\net10.0\sistema-estacionamento-desafio.deps.json
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\bin\Debug\net10.0\sistema-estacionamento-desafio.runtimeconfig.json
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\bin\Debug\net10.0\sistema-estacionamento-desafio.dll
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\bin\Debug\net10.0\sistema-estacionamento-desafio.pdb
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\sistema-estacionamento-desafio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\sistema-estacionamento-desafio.AssemblyInfoInputs.cache
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\sistema-estacionamento-desafio.AssemblyInfo.cs
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\sistema-estacionamento-desafio.csproj.CoreCompileInputs.cache
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\sistema-estacionamento-desafio.dll
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\refint\sistema-estacionamento-desafio.dll
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\sistema-estacionamento-desafio.pdb
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\sistema-estacionamento-desafio.genruntimeconfig.cache
+C:\Users\thain\OneDrive\Documentos\Estudos-Programação\CSharp\Projetos\sistema-estacionamento-desafio\obj\Debug\net10.0\ref\sistema-estacionamento-desafio.dll
