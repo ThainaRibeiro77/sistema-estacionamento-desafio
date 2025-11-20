@@ -31,5 +31,6 @@ O código conta com uma estrutura básica de modelos, objetos e lógica de negó
 3. Abra o projeto no Visual Studio ou outra IDE que suporte .NET;
 4. Restaure os pacotes (se houver);
 5. Compile e execute o projeto;
-6.Siga as instruções no console para interagir com o sistema de estacionamento.
+6. Siga as instruções no console para interagir com o sistema de estacionamento.
+
 
